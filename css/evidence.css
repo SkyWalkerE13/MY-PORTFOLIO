@@ -1,0 +1,25 @@
+/* Actual screenshots and original certificates. */
+#experience[hidden] { display: none; }
+.real-projects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.real-projects .project-card:first-child { grid-column: 1 / -1; }
+.real-projects .project-card:first-child { display: grid; grid-template-columns: 1.25fr 1fr; }
+.real-projects .evidence-image { display: block; height: auto; aspect-ratio: 1265 / 712; align-self: center; background: #0b1018; }
+.real-projects .project-img { object-fit: contain; width: 100%; height: 100%; filter: none; }
+.real-projects .project-card:hover .project-img { transform: none; }
+.evidence-meta { font-family: var(--font-mono); font-size: .75rem; letter-spacing: .1em; color: var(--neon-cyan); }
+.evidence-note { padding-left: 12px; border-left: 2px solid var(--neon-cyan); color: var(--text-muted); font-size: .8rem; line-height: 1.6; }
+.evidence-jump { display: inline-block; margin-top: 20px; font-family: var(--font-mono); color: var(--neon-cyan); text-underline-offset: 5px; }
+.evidence-jump:hover { text-decoration: underline; }
+.certificate-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+.certificate-card { overflow: hidden; display: flex; flex-direction: column; background: var(--bg-card); border: 1px solid rgba(0,240,255,.2); border-radius: 8px; }
+.certificate-preview { display: block; aspect-ratio: 1.414; background: #f5f5f1; }
+.certificate-preview img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.certificate-card .project-actions { margin-top: auto; flex-wrap: wrap; }
+.certificate-card .project-btn { min-width: 140px; }
+.certificate-card .project-title { font-size: 1.2rem; line-height: 1.4; }
+.certificate-card a:focus-visible, .real-projects a:focus-visible, .evidence-jump:focus-visible { outline: 2px solid var(--neon-yellow); outline-offset: -3px; }
+@media (max-width: 700px) {
+  .real-projects, .certificate-grid { grid-template-columns: minmax(0, 1fr); }
+  .real-projects .project-card:first-child { display: flex; grid-column: auto; }
+  .certificate-card .project-info, .real-projects .project-info { padding: 20px; }
+}

@@ -989,7 +989,15 @@ img {
   border-color: var(--neon-cyan);
   color: #04060d;
   box-shadow: var(--shadow-cyan-sm);
-  scale: 1.1; /* individual property: keeps the translate() positioning transform intact */
+}
+
+.orbit-lang-item[data-lang="en"],
+.orbit-lang-item[data-lang="ja"] {
+  margin-top: 22px;
+}
+
+.orbit-menu > .orbit-lang-item {
+  transition: opacity 0.2s ease, visibility 0.2s ease, background-color 0.2s ease, color 0.2s ease;
 }
 
 .orbit-lang-item.active {

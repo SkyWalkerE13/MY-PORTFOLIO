@@ -42,6 +42,7 @@
 
   <!-- Core Stylesheet -->
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/evidence.css">
 </head>
 
 <body>
@@ -118,8 +119,8 @@
         <a href="#projects" class="nav-link">
           <span class="nav-link-num">03.</span><span data-i18n="nav.projects">Projects</span>
         </a>
-        <a href="#experience" class="nav-link">
-          <span class="nav-link-num">04.</span><span data-i18n="nav.experience">Experience</span>
+        <a href="#certificates" class="nav-link">
+          <span class="nav-link-num">04.</span><span data-i18n="work.certs">Certificates</span>
         </a>
         <a href="#contact" class="nav-link">
           <span class="nav-link-num">05.</span><span data-i18n="nav.contact">Contact</span>
@@ -180,7 +181,7 @@
       <a href="#about" class="mobile-nav-link">01 // <span data-i18n="nav.about">About</span></a>
       <a href="#skills" class="mobile-nav-link">02 // <span data-i18n="nav.skills">Skills</span></a>
       <a href="#projects" class="mobile-nav-link">03 // <span data-i18n="nav.projects">Projects</span></a>
-      <a href="#experience" class="mobile-nav-link">04 // <span data-i18n="nav.experience">Experience</span></a>
+      <a href="#certificates" class="mobile-nav-link">04 // <span data-i18n="work.certs">Certificates</span></a>
       <a href="#contact" class="mobile-nav-link">05 // <span data-i18n="nav.contact">Contact</span></a>
 
       <!-- Mobile Language Switcher -->
@@ -618,186 +619,132 @@
          ====================================================================== -->
     <section class="section-wrapper" id="projects">
       <div class="container">
-
-        <!-- Section Header -->
         <div class="section-header reveal-item">
-          <div class="section-tag">
-            <span data-i18n="projects.tag">// 03. MISSION DIRECTIVES</span>
-          </div>
-          <h2 class="section-title">
-            <span data-i18n="projects.title">PROJECTS PORTFOLIO</span>
-            <span class="section-title-line"></span>
-          </h2>
-          <p class="section-desc" data-i18n="projects.subtitle">
-            Production deployments, intelligent systems, and scalable applications engineered with modern web and AI
-            frameworks.
-          </p>
+          <div class="section-tag">// 03. SELECTED WORK</div>
+          <h2 class="section-title"><span data-i18n="work.title">SELECTED PROJECTS</span><span class="section-title-line"></span></h2>
+          <p class="section-desc" data-i18n="work.subtitle">Websites and tools built from real project code. Open each screenshot to explore the interface.</p>
+          <a class="evidence-jump" href="#certificates"><span data-i18n="work.certs">CERTIFICATES</span> ↓</a>
         </div>
-
-        <!-- 4 Editable Project Cards Grid -->
-        <div class="projects-grid">
-
-          <!-- PROJECT 01 — COBOT MANAGEMENT CRM -->
-          <article class="project-card reveal-item">
-            <div class="project-image-box">
-              <img src="assets/images/projects/project-01.jpg" alt="Cobot Management CRM Preview" class="project-img">
-              <div class="project-overlay"></div>
-              <span class="project-badge-id">PRJ_SYS // #01</span>
-              <span class="project-status-tag" data-i18n="projects.statusProd">PRODUCTION</span>
-            </div>
-
+        <div class="projects-grid real-projects">
+          <article class="project-card reveal-item" id="project-allwraps">
+            <a class="project-image-box evidence-image" href="assets/images/projects/allwraps.png" target="_blank" rel="noopener" aria-label="ALLWRAPS screenshot">
+              <img src="assets/images/projects/allwraps.png" alt="ALLWRAPS — actual application interface" class="project-img" loading="lazy" width="1265" height="712">
+            </a>
             <div class="project-info">
-              <h3 class="project-title" data-i18n="projects.p1Title">PROJECT 01 — COBOT MANAGEMENT CRM</h3>
-              <p class="project-desc" data-i18n="projects.p1Desc">
-                A management platform for collaborative robotics, customer management, and maintenance tracking.
-                Features real-time IoT telemetry, service scheduling, and diagnostics dashboards.
-              </p>
-
-              <div class="project-tech-stack">
-                <span class="tech-tag">Python</span>
-                <span class="tech-tag">Node.js</span>
-                <span class="tech-tag">PostgreSQL</span>
-                <span class="tech-tag">REST APIs</span>
-                <span class="tech-tag">Docker</span>
-              </div>
-
-              <div class="project-actions">
-                <a href="https://github.com/Sky" target="_blank" rel="noopener noreferrer"
-                  class="project-btn project-btn-outline" data-i18n="projects.btnGithub">
-                  GITHUB REPO
-                </a>
-                <a href="https://demo.example.com/cobot-crm" target="_blank" rel="noopener noreferrer"
-                  class="project-btn project-btn-primary" data-i18n="projects.btnLive">
-                  LIVE DEMO
-                </a>
-              </div>
+              <div class="evidence-meta">01 / WEB / AUTOMOTIVE</div>
+              <h3 class="project-title">ALLWRAPS</h3>
+              <p class="project-desc" data-i18n="work.allwraps">A multi-page automotive studio website with a service catalog, a filterable gallery, a journal and quote forms. Shared templates and a Python build script keep pages consistent.</p>
+              <p class="evidence-note" data-i18n="work.awNote">Local website preview. Public deployment not verified.</p>
+              <div class="project-tech-stack"><span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span class="tech-tag">JavaScript</span><span class="tech-tag">Python</span></div>
+              <div class="project-actions"><a href="assets/images/projects/allwraps.png" target="_blank" rel="noopener" class="project-btn project-btn-primary"><span data-i18n="work.shot">View screenshot</span> ↗</a></div>
             </div>
           </article>
-
-          <!-- PROJECT 02 — OPEN HYPE E-COMMERCE -->
-          <article class="project-card reveal-item">
-            <div class="project-image-box">
-              <img src="assets/images/projects/project-02.jpg" alt="Open Hype E-Commerce Preview" class="project-img">
-              <div class="project-overlay"></div>
-              <span class="project-badge-id">PRJ_SYS // #02</span>
-              <span class="project-status-tag" style="border-color: var(--neon-cyan); color: var(--neon-cyan);"
-                data-i18n="projects.statusLive">LIVE SYSTEM</span>
-            </div>
-
+          <article class="project-card reveal-item" id="project-leadgen">
+            <a class="project-image-box evidence-image" href="assets/images/projects/leadgen.png" target="_blank" rel="noopener" aria-label="Leadgen screenshot">
+              <img src="assets/images/projects/leadgen.png" alt="Leadgen — actual application interface" class="project-img" loading="lazy" width="1265" height="712">
+            </a>
             <div class="project-info">
-              <h3 class="project-title" data-i18n="projects.p2Title">PROJECT 02 — OPEN HYPE E-COMMERCE</h3>
-              <p class="project-desc" data-i18n="projects.p2Desc">
-                An e-commerce platform with product catalogs, inventory management, and online ordering. Built for
-                high-throughput transactions with resilient checkout flows and responsive interfaces.
-              </p>
-
-              <div class="project-tech-stack">
-                <span class="tech-tag">Next.js</span>
-                <span class="tech-tag">TypeScript</span>
-                <span class="tech-tag">PostgreSQL</span>
-                <span class="tech-tag">REST APIs</span>
-                <span class="tech-tag">Docker</span>
-              </div>
-
-              <div class="project-actions">
-                <a href="https://github.com/SkyWalkerE13" target="_blank" rel="noopener noreferrer"
-                  class="project-btn project-btn-outline" data-i18n="projects.btnGithub">
-                  GITHUB REPO
-                </a>
-                <a href="https://demo.example.com/open-hype" target="_blank" rel="noopener noreferrer"
-                  class="project-btn project-btn-primary" data-i18n="projects.btnLive">
-                  LIVE DEMO
-                </a>
-              </div>
+              <div class="evidence-meta">02 / APP / LEAD RESEARCH</div>
+              <h3 class="project-title">Leadgen</h3>
+              <p class="project-desc" data-i18n="work.leadgen">A business discovery and lead management application with a React interface, Python API, PostgreSQL, source-based research and a sales pipeline.</p>
+              <p class="evidence-note" data-i18n="work.lgNote">Frontend preview. PostgreSQL is not connected in this capture.</p>
+              <div class="project-tech-stack"><span class="tech-tag">React</span><span class="tech-tag">Python</span><span class="tech-tag">PostgreSQL</span><span class="tech-tag">REST API</span></div>
+              <div class="project-actions"><a href="assets/images/projects/leadgen.png" target="_blank" rel="noopener" class="project-btn project-btn-primary"><span data-i18n="work.shot">View screenshot</span> ↗</a></div>
             </div>
           </article>
-
-          <!-- PROJECT 03 — AI AUTOMATION SYSTEM -->
-          <article class="project-card reveal-item">
-            <div class="project-image-box">
-              <img src="assets/images/projects/project-03.jpg" alt="AI Automation System Preview" class="project-img">
-              <div class="project-overlay"></div>
-              <span class="project-badge-id">PRJ_SYS // #03</span>
-              <span class="project-status-tag" style="border-color: var(--neon-green); color: var(--neon-green);"
-                data-i18n="projects.statusAuto">AUTONOMOUS</span>
-            </div>
-
+          <article class="project-card reveal-item" id="project-wrap-leads">
+            <a class="project-image-box evidence-image" href="assets/images/projects/wrap-leads.png" target="_blank" rel="noopener" aria-label="Wrap Leads · EJ screenshot">
+              <img src="assets/images/projects/wrap-leads.png" alt="Wrap Leads · EJ — actual application interface" class="project-img" loading="lazy" width="1265" height="712">
+            </a>
             <div class="project-info">
-              <h3 class="project-title" data-i18n="projects.p3Title">PROJECT 03 — AI AUTOMATION SYSTEM</h3>
-              <p class="project-desc" data-i18n="projects.p3Desc">
-                An AI-powered automation solution for business workflows. Integrates autonomous multi-agent reasoning,
-                document extraction, vector indexing, and automated webhook triggers.
-              </p>
-
-              <div class="project-tech-stack">
-                <span class="tech-tag">Python</span>
-                <span class="tech-tag">LLM Applications</span>
-                <span class="tech-tag">AI Agents</span>
-                <span class="tech-tag">n8n</span>
-                <span class="tech-tag">API Integration</span>
-              </div>
-
-              <div class="project-actions">
-                <a href="https://github.com/SkyWalkerE13" target="_blank" rel="noopener noreferrer"
-                  class="project-btn project-btn-outline" data-i18n="projects.btnGithub">
-                  GITHUB REPO
-                </a>
-                <a href="https://demo.example.com/ai-automation" target="_blank" rel="noopener noreferrer"
-                  class="project-btn project-btn-primary" data-i18n="projects.btnLive">
-                  LIVE DEMO
-                </a>
-              </div>
+              <div class="evidence-meta">03 / APP / PROSPECTING</div>
+              <h3 class="project-title">Wrap Leads · EJ</h3>
+              <p class="project-desc" data-i18n="work.wrap">A local prospecting tool for wrap, PPF and tint studios. Includes city and service filters, lead stages, follow-ups and CSV import/export backed by SQLite.</p>
+              <p class="evidence-note" data-i18n="work.wlNote">Local application running with an empty preview database.</p>
+              <div class="project-tech-stack"><span class="tech-tag">Python</span><span class="tech-tag">JavaScript</span><span class="tech-tag">SQLite</span><span class="tech-tag">CSV</span></div>
+              <div class="project-actions"><a href="assets/images/projects/wrap-leads.png" target="_blank" rel="noopener" class="project-btn project-btn-primary"><span data-i18n="work.shot">View screenshot</span> ↗</a></div>
             </div>
           </article>
-
-          <!-- PROJECT 04 — PERSONAL SOFTWARE PROJECT -->
-          <article class="project-card reveal-item">
-            <div class="project-image-box">
-              <img src="assets/images/projects/project-04.jpg" alt="Personal Software Project Preview"
-                class="project-img">
-              <div class="project-overlay"></div>
-              <span class="project-badge-id">PRJ_SYS // #04</span>
-              <span class="project-status-tag" style="border-color: var(--neon-purple); color: var(--neon-purple);"
-                data-i18n="projects.statusExp">EXPERIMENTAL</span>
-            </div>
-
-            <div class="project-info">
-              <h3 class="project-title" data-i18n="projects.p4Title">PROJECT 04 — PERSONAL SOFTWARE PROJECT</h3>
-              <p class="project-desc" data-i18n="projects.p4Desc">
-                A placeholder for an additional application. Features high-concurrency microservices, modular data
-                synchronization, and developer telemetry tooling.
-              </p>
-
-              <div class="project-tech-stack">
-                <span class="tech-tag">JavaScript</span>
-                <span class="tech-tag">React</span>
-                <span class="tech-tag">Node.js</span>
-                <span class="tech-tag">MongoDB</span>
-                <span class="tech-tag">REST APIs</span>
-              </div>
-
-              <div class="project-actions">
-                <a href="https://github.com/YOUR_USERNAME/personal-software-project" target="_blank"
-                  rel="noopener noreferrer" class="project-btn project-btn-outline" data-i18n="projects.btnGithub">
-                  GITHUB REPO
-                </a>
-                <a href="https://demo.example.com/personal-project" target="_blank" rel="noopener noreferrer"
-                  class="project-btn project-btn-primary" data-i18n="projects.btnLive">
-                  LIVE DEMO
-                </a>
-              </div>
-            </div>
-          </article>
-
         </div>
-
+      </div>
+    </section>
+    <section class="section-wrapper" id="certificates">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <div class="section-tag">// LEARNING & PARTICIPATION</div>
+          <h2 class="section-title"><span data-i18n="work.certs">CERTIFICATES</span><span class="section-title-line"></span></h2>
+          <p class="section-desc" data-i18n="work.certSub">Courses and events, with original documents available to view.</p>
+        </div>
+        <div class="certificate-grid">
+          <article class="certificate-card reveal-item">
+            <a class="certificate-preview" href="assets/certificates/IBMDesign20261209-20-hu8efm-1.pdf" target="_blank" rel="noopener" aria-label="Cloud Computing Fundamentals PDF">
+              <img src="assets/certificates/IBMDesign20261209-20-hu8efm-1.png" alt="Cloud Computing Fundamentals — original certificate" loading="lazy" width="1400" height="990">
+            </a>
+            <div class="project-info">
+              <div class="evidence-meta">09.12.2026</div>
+              <h3 class="project-title">Cloud Computing Fundamentals</h3>
+              <p class="project-desc" data-i18n="work.cloudDesc">Course credential · IBM SkillsBuild</p>
+              <div class="project-actions">
+                <a class="project-btn project-btn-primary" href="assets/certificates/IBMDesign20261209-20-hu8efm-1.pdf" target="_blank" rel="noopener"><span data-i18n="work.pdf">Open PDF</span> ↗</a>
+                <a class="project-btn project-btn-outline" href="https://www.credly.com/badges/80d05adf-f20f-4637-9955-ebcfa5fb901a" target="_blank" rel="noopener"><span data-i18n="work.verify">Verify on Credly</span> ↗</a>
+                
+              </div>
+            </div>
+          </article>
+          <article class="certificate-card reveal-item">
+            <a class="certificate-preview" href="assets/certificates/HCK-2026-8YA28164.pdf" target="_blank" rel="noopener" aria-label="Claude Code Build Day Astana PDF">
+              <img src="assets/certificates/HCK-2026-8YA28164.png" alt="Claude Code Build Day Astana — original certificate" loading="lazy" width="1400" height="990">
+            </a>
+            <div class="project-info">
+              <div class="evidence-meta">02.12.2026</div>
+              <h3 class="project-title">Claude Code Build Day Astana</h3>
+              <p class="project-desc" data-i18n="work.claudeDesc">Participation · Astana, Kazakhstan · Two certificate IDs for the same event.</p>
+              <div class="project-actions">
+                <a class="project-btn project-btn-primary" href="assets/certificates/HCK-2026-8YA28164.pdf" target="_blank" rel="noopener"><span data-i18n="work.pdf">Open PDF</span> ↗</a>
+                
+                <a class="project-btn project-btn-outline" href="assets/certificates/HCK-2026-Z3WXG21Q.pdf" target="_blank" rel="noopener"><span data-i18n="work.other">Second certificate</span> ↗</a>
+              </div>
+            </div>
+          </article>
+          <article class="certificate-card reveal-item">
+            <a class="certificate-preview" href="assets/certificates/course_1434_certificate_ru-2.pdf" target="_blank" rel="noopener" aria-label="Data analysis and forecasting with Python and AI PDF">
+              <img src="assets/certificates/course_1434_certificate_ru-2.png" alt="Data analysis and forecasting with Python and AI — original certificate" loading="lazy" width="1400" height="990">
+            </a>
+            <div class="project-info">
+              <div class="evidence-meta">12.10.2026</div>
+              <h3 class="project-title" data-i18n="work.python">Data analysis and forecasting with Python and AI</h3>
+              <p class="project-desc" data-i18n="work.pythonDesc">36-hour course · Abylkas Saginov Karaganda Technical University · Skills Enbek</p>
+              <div class="project-actions">
+                <a class="project-btn project-btn-primary" href="assets/certificates/course_1434_certificate_ru-2.pdf" target="_blank" rel="noopener"><span data-i18n="work.pdf">Open PDF</span> ↗</a>
+                
+                
+              </div>
+            </div>
+          </article>
+          <article class="certificate-card reveal-item">
+            <a class="certificate-preview" href="assets/certificates/FinIQ-2026-certificate.pdf" target="_blank" rel="noopener" aria-label="FinIQ 2026 PDF">
+              <img src="assets/certificates/FinIQ-2026-certificate.png" alt="FinIQ 2026 — original certificate" loading="lazy" width="1400" height="990">
+            </a>
+            <div class="project-info">
+              <div class="evidence-meta">2026</div>
+              <h3 class="project-title">FinIQ 2026</h3>
+              <p class="project-desc" data-i18n="work.finDesc">Participation in the national financial security dictation.</p>
+              <div class="project-actions">
+                <a class="project-btn project-btn-primary" href="assets/certificates/FinIQ-2026-certificate.pdf" target="_blank" rel="noopener"><span data-i18n="work.pdf">Open PDF</span> ↗</a>
+                
+                
+              </div>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
     <!-- ======================================================================
          8. EXPERIENCE / EDUCATION SECTION
          ====================================================================== -->
-    <section class="section-wrapper" id="experience">
+    <!-- Template employment and education claims are withheld pending owner confirmation. -->
+    <section class="section-wrapper" id="experience" hidden>
       <div class="container">
 
         <!-- Section Header -->
@@ -912,41 +859,7 @@
               </div>
             </div>
 
-            <!-- Certification Item 1 -->
-            <div class="timeline-item reveal-item">
-              <div class="timeline-node"></div>
-              <div class="timeline-card glass-panel">
-                <div class="timeline-meta">
-                  <span class="timeline-period" data-i18n="experience.cert1Period">CERTIFICATION</span>
-                  <span class="timeline-company" data-i18n="experience.cert1Org">AI & AUTOMATION SPECIALIST</span>
-                </div>
-                <h3 class="timeline-role" data-i18n="experience.cert1Role">Generative AI & Autonomous Agent Architecture
-                </h3>
-                <ul class="timeline-list">
-                  <li class="timeline-list-item" data-i18n="experience.cert1_1">Advanced credential in multi-agent
-                    orchestration, function calling, and vector search retrieval.</li>
-                  <li class="timeline-list-item" data-i18n="experience.cert1_2">Practical certification in enterprise
-                    n8n workflow integrations and API resilience.</li>
-                </ul>
-              </div>
-            </div>
-
-            <!-- Certification Item 2 -->
-            <div class="timeline-item reveal-item">
-              <div class="timeline-node"></div>
-              <div class="timeline-card glass-panel">
-                <div class="timeline-meta">
-                  <span class="timeline-period" data-i18n="experience.cert2Period">CERTIFICATION</span>
-                  <span class="timeline-company" data-i18n="experience.cert2Org">CLOUD & CONTAINERS</span>
-                </div>
-                <h3 class="timeline-role" data-i18n="experience.cert2Role">Docker & Cloud-Native Architecture</h3>
-                <ul class="timeline-list">
-                  <li class="timeline-list-item" data-i18n="experience.cert2_1">Comprehensive credential in
-                    containerization, multi-stage builds, and microservices clustering.</li>
-                </ul>
-              </div>
-            </div>
-
+            <a class="evidence-jump" href="#certificates" data-i18n="work.certs">CERTIFICATES</a>
           </div>
         </div>
 
@@ -1189,6 +1102,7 @@
 
   <!-- i18n Dictionary Engine -->
   <script src="js/i18n.js"></script>
+  <script src="js/portfolio-content.js"></script>
 
   <!-- Core JavaScript -->
   <script src="js/script.js"></script>
